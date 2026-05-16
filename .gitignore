@@ -1,0 +1,63 @@
+# ---- OS / Editor ----
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS thumbnails
+._*
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# ---- Node ----
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / cache
+.dist/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# ---- Temp / output ----
+/tmp/
+tmp/
+*.tmp
+*.temp
+
+# OpenClaw / local artifacts
+.openclaw/
+
+# If you extracted the EPUB locally, ignore it
+**/tmp_dune_epub/
+**/dune_epub/
+
+# Ignore OS-specific trash
+.Trashes
+
+# Optional: ignore local-only notes
+NOTES.md
